@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Guardian</title>
+  <circle cx="32" cy="32" r="27" fill="#07102f" stroke="#7ea7ff" stroke-width="2"/>
+  <text x="32" y="43" fill="#9fc0ff" font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="middle">G</text>
+</svg>

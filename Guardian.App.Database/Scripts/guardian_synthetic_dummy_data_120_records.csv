@@ -1,0 +1,121 @@
+account,fleet,vehicle,class,type,group,monitored,vehicle_registration,vehicle_contact,serial_number,software_version,device_state,device_registration,fleet_allocation,vehicle_installation,device_contact,config_update
+Moonfern Haulage,Tinsel Cloud 01,Zorvex Trailwhale,Medium Vehicle,Tracker,Acorn Fieldwork,No,FIC-MINT-001,Blair Bramble,GDSN10011,4.7.3,NewAsset,,,,Blair Bramble,
+Coppercloud Transit,Velvet Loop 01,Mimbleton Cargofox,Light Vehicle,Tracker,Nimbus Dispatch,No,FIC-ORBT-002,Arden Tumble,GDSN10012,4.6.1,NewAsset,07-03-2026,06-01-2024,,Arden Tumble,
+Velvet Comet Cargo,Lantern Trail 01,Quorli Ridgehopper,Medium Vehicle,Tracker,Kettle Freight,No,FIC-MINT-003,Sunny Pebble,GDSN10013,4.7.3,NewAsset,17-12-2025,16-09-2024,12-08-2024,Sunny Pebble,12-04-2024
+Juniper Arc Mobility,Acorn Meadow 01,Veltrix Moonhauler,Medium Vehicle,Tracker,Tinsel Transit,No,FIC-ORBT-004,Finley Thistledown,GDSN10014,5.1.0,NewAsset,,,,Finley Thistledown,
+Blue Lantern Carriers,Clover Harbor 01,Praxle Dustkipper,Medium Vehicle,Tracker,Moon Parceling,No,FIC-KITE-005,Parker Mossbucket,GDSN10015,5.0.1,NewAsset,,,,Parker Mossbucket,
+Pixel Harbor Logistics,Turtle Garden 01,Blimberock Roadpuff,Medium Vehicle,Tracker,Comet Packing,No,FIC-KITE-006,Quinn Tumble,GDSN10016,5.0.1,NewAsset,,,,Quinn Tumble,
+Misty Orbit Freight,Moonbeam Station 01,Nuvanta Skywagon,Medium Vehicle,Tracker,Kettle Freight,No,FIC-KITE-007,Rowan Kite,GDSN10017,4.6.0,NewAsset,27-05-2025,21-05-2026,09-06-2026,Rowan Kite,20-07-2026
+Cobalt Meadow Transport,Velvet Circuit 01,Floopster Ironfin,Light Vehicle,Tracker,Cloud Sorting,No,FIC-ORBT-008,Kit Bramble,GDSN10018,5.0.1,NewAsset,10-07-2024,25-04-2025,03-11-2024,Kit Bramble,02-07-2024
+Wafflewood Distribution,Turtle Harbor 01,Kavoodle Stoneglider,Medium Vehicle,Tracker,Nimbus Dispatch,No,FIC-ORBT-009,Avery Doodle,GDSN10019,5.0.1,NewAsset,,,,Avery Doodle,
+Amber Kite Industrial,Jigsaw Meadow 01,Razzimo Driftcart,Medium Vehicle,Tracker,Comet Packing,No,FIC-PLUM-010,Morgan Pebble,GDSN10020,4.7.0,NewAsset,28-08-2025,08-04-2026,,Morgan Pebble,
+Cloudberry Routeworks,Jigsaw Loop 01,Wexberry Loadrunner,Medium Vehicle,Tracker,Lantern Routes,No,FIC-MINT-011,Skyler Copperfield,GDSN10021,4.6.0,NewAsset,01-10-2025,09-04-2024,30-01-2025,Skyler Copperfield,20-03-2025
+Marble Finch Cargo,Mango Express 01,Tromble Peakmover,Heavy Vehicle,Tracker,Acorn Fieldwork,No,FIC-PLUM-012,Blair Moonwhistle,GDSN10022,4.6.1,NewAsset,,,,Blair Moonwhistle,
+Puddlejump Fleet Co.,Kettle Parade 01,Jibberlane Cloudtruck,Light Vehicle,Tracker,Lantern Routes,No,FIC-PLUM-013,Emery Pebble,GDSN10023,4.5.2,NewAsset,,,,Riley Copperfield,
+Silver Acorn Transit,Pixel Station 01,Orbito Gravelkite,Medium Vehicle,Tracker,Pebble Delivery,No,FIC-PLUM-014,Cameron Bramble,GDSN10024,4.6.1,NewAsset,13-08-2025,29-06-2025,16-04-2026,Cameron Bramble,08-03-2026
+Neon Thistle Haulers,Tinsel Express 01,Puffalo Ridgevan,Medium Vehicle,Tracker,Velvet Routing,No,FIC-ZING-015,Dakota Cloudberry,GDSN10025,4.6.0,NewAsset,26-03-2026,29-08-2024,18-09-2024,Dakota Cloudberry,10-09-2024
+Quiet Volcano Logistics,Jigsaw Cloud 01,Snorvex Cargofern,Light Vehicle,Tracker,Acorn Fieldwork,No,FIC-PLUM-016,Wren Frostbutton,GDSN10026,5.1.0,NewAsset,04-04-2026,22-12-2025,17-01-2024,Wren Frostbutton,02-10-2025
+Paper Moon Delivery,Acorn Station 01,Tumblewick Haulbird,Medium Vehicle,Tracker,Pixel Distribution,No,FIC-ORBT-017,River Thistledown,GDSN10027,4.7.3,NewAsset,17-01-2024,05-04-2026,,River Thistledown,
+Bramble Rocket Transport,Pancake Circuit 01,Glimmerax Fieldhopper,Heavy Vehicle,Tracker,Orbit Supplies,No,FIC-MINT-018,Ellis Tumble,GDSN10028,4.6.1,NewAsset,19-03-2025,23-02-2025,,Ellis Tumble,
+Lemon Compass Freight,Clover Express 01,Cranklewood Routebeetle,Heavy Vehicle,Tracker,Cloud Sorting,No,FIC-ZING-019,Kit Doodle,GDSN10029,4.7.0,NewAsset,16-09-2025,05-04-2025,15-06-2024,Kit Doodle,
+Dandelion Bridge Cargo,Turtle Cloud 01,Vorpin Trailbox,Heavy Vehicle,Tracker,Pebble Delivery,No,FIC-KITE-020,Jamie Marzipan,GDSN10030,4.5.2,NewAsset,,,,Jamie Marzipan,
+Moonfern Haulage,Mango Express 02,Zorvex Trailwhale,Heavy Vehicle,Tracker,Cloud Sorting,No,FIC-KITE-021,Finley Rockett,GDSN10031,4.5.2,NewAsset,11-04-2026,24-01-2024,04-03-2025,Finley Rockett,28-01-2026
+Coppercloud Transit,Pancake Circuit 02,Mimbleton Cargofox,Medium Vehicle,Tracker,Acorn Fieldwork,No,FIC-ZING-022,Jordan Waffle,GDSN10032,4.6.1,NewAsset,14-02-2026,22-05-2026,,Jordan Waffle,
+Velvet Comet Cargo,Nimbus Express 02,Quorli Ridgehopper,Light Vehicle,Tracker,Kettle Freight,No,FIC-ZING-023,Rowan Kite,GDSN10033,4.7.3,NewAsset,10-07-2025,01-02-2024,25-05-2024,Rowan Kite,20-08-2025
+Juniper Arc Mobility,Jigsaw Garden 02,Veltrix Moonhauler,Heavy Vehicle,Tracker,Pebble Delivery,No,FIC-ORBT-024,Kit Pebble,GDSN10034,4.6.0,NewAsset,10-05-2025,10-02-2026,,Taylor Marzipan,
+Blue Lantern Carriers,Comet Express 02,Praxle Dustkipper,Light Vehicle,Tracker,Nimbus Dispatch,No,FIC-ZING-025,Sunny Copperfield,GDSN10035,4.7.3,NewAsset,21-01-2025,18-04-2025,01-01-2026,Sunny Copperfield,12-07-2024
+Pixel Harbor Logistics,Thimble Parade 02,Blimberock Roadpuff,Light Vehicle,Tracker,Pixel Distribution,No,FIC-KITE-026,Finley Fernloop,GDSN10036,4.7.0,NewAsset,,,,Finley Fernloop,
+Misty Orbit Freight,Turtle Meadow 02,Nuvanta Skywagon,Medium Vehicle,Tracker,Clover Haulage,No,FIC-ORBT-027,Avery Mossbucket,GDSN10037,5.0.1,NewAsset,25-03-2024,10-02-2026,,Avery Mossbucket,
+Cobalt Meadow Transport,Orbit Parade 02,Floopster Ironfin,Light Vehicle,Tracker,Pebble Delivery,No,FIC-ORBT-028,Robin Rockett,GDSN10038,5.1.0,NewAsset,,,,Robin Rockett,
+Wafflewood Distribution,Thimble Trail 02,Kavoodle Stoneglider,Light Vehicle,Tracker,Nimbus Dispatch,No,FIC-PLUM-029,Parker Moonwhistle,GDSN10039,4.6.0,NewAsset,,,,Parker Moonwhistle,
+Amber Kite Industrial,Acorn Cloud 02,Razzimo Driftcart,Heavy Vehicle,Tracker,Nimbus Dispatch,No,FIC-ZING-030,Jordan Cloudberry,GDSN10040,4.6.1,NewAsset,,,,Jamie Fernloop,
+Cloudberry Routeworks,Comet Parade 02,Wexberry Loadrunner,Heavy Vehicle,Tracker,Orbit Supplies,No,FIC-KITE-031,Indigo Mossbucket,GDSN10041,4.7.3,NewAsset,,,,Indigo Mossbucket,
+Marble Finch Cargo,Kettle Circuit 02,Tromble Peakmover,Heavy Vehicle,Tracker,Pebble Delivery,No,FIC-KITE-032,Taylor Starling,GDSN10042,4.7.3,NewAsset,20-07-2024,02-12-2024,19-02-2024,Taylor Starling,18-11-2025
+Puddlejump Fleet Co.,Moonbeam Garden 02,Jibberlane Cloudtruck,Light Vehicle,Tracker,Tinsel Transit,No,FIC-ORBT-033,Sunny Kite,GDSN10043,4.7.3,NewAsset,06-09-2025,22-06-2024,27-07-2024,Sunny Kite,24-06-2026
+Silver Acorn Transit,Velvet Parade 02,Orbito Gravelkite,Heavy Vehicle,Tracker,Nimbus Dispatch,No,FIC-MINT-034,Rowan Puddlewick,GDSN10044,4.6.0,NewAsset,12-04-2025,07-09-2024,,Rowan Puddlewick,
+Neon Thistle Haulers,Tinsel Harbor 02,Puffalo Ridgevan,Heavy Vehicle,Tracker,Jigsaw Logistics,No,FIC-ORBT-035,Sunny Moonwhistle,GDSN10045,5.0.1,NewAsset,,,,Sunny Moonwhistle,
+Quiet Volcano Logistics,Turtle Loop 02,Snorvex Cargofern,Light Vehicle,Tracker,Nimbus Dispatch,No,FIC-ORBT-036,Parker Doodle,GDSN10046,4.7.3,NewAsset,,,,Parker Doodle,
+Paper Moon Delivery,Acorn Trail 02,Tumblewick Haulbird,Heavy Vehicle,Tracker,Tinsel Transit,No,FIC-ZING-037,Jordan Bramble,GDSN10047,5.0.1,NewAsset,11-06-2025,30-06-2024,,Jordan Bramble,
+Bramble Rocket Transport,Clover Loop 02,Glimmerax Fieldhopper,Light Vehicle,Tracker,Tinsel Transit,No,FIC-ZING-038,Emery Bramble,GDSN10048,4.7.0,NewAsset,,,,Emery Bramble,
+Lemon Compass Freight,Pixel Garden 02,Cranklewood Routebeetle,Light Vehicle,Tracker,Clover Haulage,No,FIC-ZING-039,Cameron Starling,GDSN10049,4.5.2,NewAsset,26-06-2025,23-03-2026,29-03-2026,Phoenix Pebble,02-09-2025
+Dandelion Bridge Cargo,Acorn Cloud 02,Vorpin Trailbox,Light Vehicle,Tracker,Pixel Distribution,No,FIC-PLUM-040,Sage Waffle,GDSN10050,4.6.1,NewAsset,,,,Taylor Frostbutton,
+Moonfern Haulage,Orbit Harbor 03,Zorvex Trailwhale,Medium Vehicle,Tracker,Clover Haulage,No,FIC-KITE-041,Dakota Cloudberry,GDSN10051,5.1.0,NewAsset,,,,Dakota Cloudberry,
+Coppercloud Transit,Kettle Station 03,Mimbleton Cargofox,Heavy Vehicle,Tracker,Nimbus Dispatch,No,FIC-ORBT-042,Emery Fernloop,GDSN10052,4.7.0,NewAsset,,,,Emery Fernloop,
+Velvet Comet Cargo,Velvet Express 03,Quorli Ridgehopper,Medium Vehicle,Tracker,Clover Haulage,No,FIC-ORBT-043,Marlow Cloudberry,GDSN10053,4.7.3,NewAsset,,,,Sunny Waffle,
+Juniper Arc Mobility,Jigsaw Meadow 03,Veltrix Moonhauler,Heavy Vehicle,Tracker,Marshmallow Cargo,No,FIC-ZING-044,Jamie Mossbucket,GDSN10054,4.5.2,NewAsset,08-12-2024,06-02-2024,13-11-2024,Jamie Mossbucket,13-04-2024
+Blue Lantern Carriers,Acorn Trail 03,Praxle Dustkipper,Light Vehicle,Tracker,Kettle Freight,No,FIC-KITE-045,Morgan Frostbutton,GDSN10055,5.0.1,NewAsset,30-07-2025,04-04-2025,27-05-2024,Morgan Frostbutton,04-08-2025
+Pixel Harbor Logistics,Turtle Circuit 03,Blimberock Roadpuff,Light Vehicle,Tracker,Moon Parceling,No,FIC-ZING-046,Sunny Thistledown,GDSN10056,5.1.0,NewAsset,,,,Sunny Thistledown,
+Misty Orbit Freight,Lantern Loop 03,Nuvanta Skywagon,Heavy Vehicle,Tracker,Nimbus Dispatch,No,FIC-KITE-047,Casey Pebble,GDSN10057,4.6.1,NewAsset,,,,Arden Tumble,
+Cobalt Meadow Transport,Pebble Meadow 03,Floopster Ironfin,Medium Vehicle,Tracker,Marshmallow Cargo,No,FIC-MINT-048,Remy Waffle,GDSN10058,5.1.0,NewAsset,12-04-2026,24-04-2025,02-01-2025,Remy Waffle,23-01-2024
+Wafflewood Distribution,Moonbeam Station 03,Kavoodle Stoneglider,Light Vehicle,Tracker,Pebble Delivery,No,FIC-KITE-049,Quinn Orbit,GDSN10059,5.1.0,NewAsset,,,,Quinn Orbit,
+Amber Kite Industrial,Comet Circuit 03,Razzimo Driftcart,Light Vehicle,Tracker,Pixel Distribution,No,FIC-PLUM-050,Taylor Fernloop,GDSN10060,4.6.0,NewAsset,,,,Avery Orbit,
+Cloudberry Routeworks,Turtle Express 03,Wexberry Loadrunner,Heavy Vehicle,Tracker,Pixel Distribution,No,FIC-ORBT-051,Taylor Starling,GDSN10061,5.1.0,NewAsset,24-01-2024,04-02-2026,19-03-2024,Taylor Starling,28-01-2025
+Marble Finch Cargo,Comet Trail 03,Tromble Peakmover,Light Vehicle,Tracker,Cloud Sorting,No,FIC-MINT-052,Morgan Orbit,GDSN10062,4.5.2,NewAsset,,,,Morgan Orbit,
+Puddlejump Fleet Co.,Lantern Harbor 03,Jibberlane Cloudtruck,Heavy Vehicle,Tracker,Kettle Freight,No,FIC-ORBT-053,Quinn Lantern,GDSN10063,4.7.3,NewAsset,,,,Wren Clover,
+Silver Acorn Transit,Velvet Cloud 03,Orbito Gravelkite,Medium Vehicle,Tracker,Cloud Sorting,No,FIC-ORBT-054,Indigo Starling,GDSN10064,4.6.0,NewAsset,,,,Indigo Starling,
+Neon Thistle Haulers,Bumble Express 03,Puffalo Ridgevan,Medium Vehicle,Tracker,Pixel Distribution,No,FIC-MINT-055,Kit Tumble,GDSN10065,4.7.3,NewAsset,15-05-2026,03-12-2025,,Kit Tumble,
+Quiet Volcano Logistics,Moonbeam Parade 03,Snorvex Cargofern,Medium Vehicle,Tracker,Clover Haulage,No,FIC-PLUM-056,Blair Thistledown,GDSN10066,5.1.0,NewAsset,23-03-2026,26-06-2025,,Blair Thistledown,
+Paper Moon Delivery,Mango Cloud 03,Tumblewick Haulbird,Medium Vehicle,Tracker,Velvet Routing,No,FIC-ORBT-057,Jordan Orbit,GDSN10067,4.7.3,NewAsset,07-03-2024,11-10-2025,20-02-2025,Jordan Orbit,25-08-2026
+Bramble Rocket Transport,Cinnamon Parade 03,Glimmerax Fieldhopper,Heavy Vehicle,Tracker,Pebble Delivery,No,FIC-PLUM-058,Robin Waffle,GDSN10068,4.7.0,NewAsset,,,,Robin Waffle,
+Lemon Compass Freight,Acorn Harbor 03,Cranklewood Routebeetle,Medium Vehicle,Tracker,Pebble Delivery,No,FIC-ORBT-059,Wren Puddlewick,GDSN10069,4.6.1,NewAsset,,,,Wren Puddlewick,
+Dandelion Bridge Cargo,Mango Cloud 03,Vorpin Trailbox,Heavy Vehicle,Tracker,Pixel Distribution,No,FIC-ZING-060,Casey Moonwhistle,GDSN10070,5.0.1,NewAsset,,,,Casey Moonwhistle,
+Moonfern Haulage,Turtle Harbor 04,Zorvex Trailwhale,Medium Vehicle,Tracker,Jigsaw Logistics,No,FIC-MINT-061,Cameron Bramble,GDSN10071,5.1.0,NewAsset,28-06-2024,31-01-2025,,Cameron Bramble,
+Coppercloud Transit,Clover Parade 04,Mimbleton Cargofox,Medium Vehicle,Tracker,Velvet Routing,No,FIC-MINT-062,Jamie Copperfield,GDSN10072,4.7.0,NewAsset,,,,Jamie Copperfield,
+Velvet Comet Cargo,Marshmallow Meadow 04,Quorli Ridgehopper,Heavy Vehicle,Tracker,Nimbus Dispatch,No,FIC-MINT-063,Sunny Waffle,GDSN10073,5.0.1,NewAsset,06-01-2025,21-05-2024,19-09-2024,Sunny Waffle,
+Juniper Arc Mobility,Bumble Circuit 04,Veltrix Moonhauler,Medium Vehicle,Tracker,Marshmallow Cargo,No,FIC-ORBT-064,Remy Bramble,GDSN10074,5.0.1,NewAsset,26-03-2026,16-02-2025,19-11-2025,Remy Bramble,05-03-2024
+Blue Lantern Carriers,Lantern Express 04,Praxle Dustkipper,Heavy Vehicle,Tracker,Marshmallow Cargo,No,FIC-PLUM-065,Taylor Moonwhistle,GDSN10075,4.7.0,NewAsset,,,,Taylor Moonwhistle,
+Pixel Harbor Logistics,Thimble Parade 04,Blimberock Roadpuff,Light Vehicle,Tracker,Pixel Distribution,No,FIC-PLUM-066,Sage Frostbutton,GDSN10076,4.6.0,NewAsset,,,,Sage Frostbutton,
+Misty Orbit Freight,Bumble Meadow 04,Nuvanta Skywagon,Heavy Vehicle,Tracker,Moon Parceling,No,FIC-KITE-067,Reese Bramble,GDSN10077,5.0.1,NewAsset,09-07-2025,11-06-2024,,Reese Bramble,
+Cobalt Meadow Transport,Nimbus Express 04,Floopster Ironfin,Light Vehicle,Tracker,Comet Packing,No,FIC-ORBT-068,Parker Frostbutton,GDSN10078,5.0.1,NewAsset,06-02-2026,05-05-2025,08-05-2026,Kit Bramble,
+Wafflewood Distribution,Velvet Loop 04,Kavoodle Stoneglider,Heavy Vehicle,Tracker,Tinsel Transit,No,FIC-PLUM-069,Robin Thistledown,GDSN10079,5.0.1,NewAsset,,,,Robin Thistledown,
+Amber Kite Industrial,Pixel Station 04,Razzimo Driftcart,Medium Vehicle,Tracker,Pebble Delivery,No,FIC-ZING-070,Remy Tumble,GDSN10080,4.6.0,NewAsset,06-04-2024,25-05-2024,10-06-2025,Remy Tumble,28-10-2025
+Cloudberry Routeworks,Kettle Meadow 04,Wexberry Loadrunner,Light Vehicle,Tracker,Moon Parceling,No,FIC-PLUM-071,Reese Starling,GDSN10081,4.7.0,NewAsset,,,,Reese Starling,
+Marble Finch Cargo,Pancake Express 04,Tromble Peakmover,Heavy Vehicle,Tracker,Comet Packing,No,FIC-MINT-072,Reese Doodle,GDSN10082,4.7.3,NewAsset,,,,Jamie Lantern,
+Puddlejump Fleet Co.,Turtle Express 04,Jibberlane Cloudtruck,Medium Vehicle,Tracker,Marshmallow Cargo,No,FIC-ZING-073,Marlow Frostbutton,GDSN10083,4.5.2,NewAsset,,,,Marlow Frostbutton,
+Silver Acorn Transit,Kettle Garden 04,Orbito Gravelkite,Medium Vehicle,Tracker,Tinsel Transit,No,FIC-KITE-074,Indigo Lantern,GDSN10084,4.7.0,NewAsset,14-06-2024,17-03-2025,08-12-2025,Indigo Lantern,02-12-2025
+Neon Thistle Haulers,Turtle Garden 04,Puffalo Ridgevan,Medium Vehicle,Tracker,Orbit Supplies,No,FIC-PLUM-075,Casey Moonwhistle,GDSN10085,5.0.1,NewAsset,,,,Taylor Mossbucket,
+Quiet Volcano Logistics,Nimbus Meadow 04,Snorvex Cargofern,Heavy Vehicle,Tracker,Tinsel Transit,No,FIC-MINT-076,Taylor Cloudberry,GDSN10086,4.6.0,NewAsset,,,,Taylor Cloudberry,
+Paper Moon Delivery,Velvet Cloud 04,Tumblewick Haulbird,Medium Vehicle,Tracker,Acorn Fieldwork,No,FIC-ZING-077,Jordan Orbit,GDSN10087,4.7.3,NewAsset,,,,Jordan Orbit,
+Bramble Rocket Transport,Pancake Loop 04,Glimmerax Fieldhopper,Light Vehicle,Tracker,Lantern Routes,No,FIC-PLUM-078,Cameron Puddlewick,GDSN10088,4.6.0,NewAsset,05-10-2025,13-05-2026,,Indigo Lantern,
+Lemon Compass Freight,Orbit Circuit 04,Cranklewood Routebeetle,Heavy Vehicle,Tracker,Marshmallow Cargo,No,FIC-ZING-079,Skyler Lantern,GDSN10089,4.5.2,NewAsset,,,,Skyler Lantern,
+Dandelion Bridge Cargo,Bumble Loop 04,Vorpin Trailbox,Heavy Vehicle,Tracker,Acorn Fieldwork,No,FIC-ZING-080,Riley Bramble,GDSN10090,5.0.1,NewAsset,08-06-2024,15-01-2026,19-01-2024,River Bramble,13-11-2025
+Moonfern Haulage,Pancake Parade 05,Zorvex Trailwhale,Medium Vehicle,Tracker,Acorn Fieldwork,No,FIC-MINT-081,Sunny Tumble,GDSN10091,4.6.1,NewAsset,,,,Sunny Tumble,
+Coppercloud Transit,Acorn Harbor 05,Mimbleton Cargofox,Heavy Vehicle,Tracker,Kettle Freight,No,FIC-PLUM-082,Quinn Thistledown,GDSN10092,4.5.2,NewAsset,08-04-2024,02-04-2024,05-12-2025,Skyler Orbit,28-03-2024
+Velvet Comet Cargo,Pebble Cloud 05,Quorli Ridgehopper,Medium Vehicle,Tracker,Pebble Delivery,No,FIC-MINT-083,Blair Lantern,GDSN10093,4.6.1,NewAsset,,,,Blair Lantern,
+Juniper Arc Mobility,Nimbus Meadow 05,Veltrix Moonhauler,Heavy Vehicle,Tracker,Pebble Delivery,No,FIC-KITE-084,Riley Orbit,GDSN10094,4.7.0,NewAsset,19-05-2026,05-02-2025,16-11-2024,Sage Copperfield,22-03-2024
+Blue Lantern Carriers,Pancake Circuit 05,Praxle Dustkipper,Heavy Vehicle,Tracker,Moon Parceling,No,FIC-PLUM-085,Morgan Kite,GDSN10095,4.6.0,NewAsset,,,,Morgan Kite,
+Pixel Harbor Logistics,Orbit Garden 05,Blimberock Roadpuff,Heavy Vehicle,Tracker,Lantern Routes,No,FIC-ZING-086,Emery Marzipan,GDSN10096,4.7.3,NewAsset,26-07-2025,23-09-2025,,Emery Marzipan,
+Misty Orbit Freight,Lantern Circuit 05,Nuvanta Skywagon,Medium Vehicle,Tracker,Lantern Routes,No,FIC-MINT-087,Alex Bramble,GDSN10097,5.1.0,NewAsset,,,,Skyler Starling,
+Cobalt Meadow Transport,Pancake Station 05,Floopster Ironfin,Light Vehicle,Tracker,Jigsaw Logistics,No,FIC-ZING-088,Ellis Starling,GDSN10098,4.7.3,NewAsset,,,,Ellis Starling,
+Wafflewood Distribution,Acorn Cloud 05,Kavoodle Stoneglider,Medium Vehicle,Tracker,Pebble Delivery,No,FIC-PLUM-089,Dakota Starling,GDSN10099,4.6.1,NewAsset,03-06-2025,29-03-2024,,Dakota Starling,
+Amber Kite Industrial,Marshmallow Express 05,Razzimo Driftcart,Light Vehicle,Tracker,Lantern Routes,No,FIC-ZING-090,Jamie Moonwhistle,GDSN10100,5.1.0,NewAsset,24-06-2025,02-11-2024,,Jamie Moonwhistle,
+Cloudberry Routeworks,Bumble Parade 05,Wexberry Loadrunner,Medium Vehicle,Tracker,Cloud Sorting,No,FIC-ZING-091,Jordan Frostbutton,GDSN10101,4.7.0,NewAsset,,,,Jordan Frostbutton,
+Marble Finch Cargo,Comet Circuit 05,Tromble Peakmover,Light Vehicle,Tracker,Orbit Supplies,No,FIC-MINT-092,Finley Tumble,GDSN10102,4.6.0,NewAsset,,,,Finley Tumble,
+Puddlejump Fleet Co.,Pancake Express 05,Jibberlane Cloudtruck,Medium Vehicle,Tracker,Pebble Delivery,No,FIC-PLUM-093,Remy Lantern,GDSN10103,4.7.0,NewAsset,27-05-2026,28-12-2024,05-04-2024,Remy Lantern,23-04-2025
+Silver Acorn Transit,Tinsel Garden 05,Orbito Gravelkite,Heavy Vehicle,Tracker,Moon Parceling,No,FIC-ZING-094,Wren Waffle,GDSN10104,4.6.0,NewAsset,,,,Casey Mossbucket,
+Neon Thistle Haulers,Pebble Cloud 05,Puffalo Ridgevan,Medium Vehicle,Tracker,Comet Packing,No,FIC-ORBT-095,Marlow Fernloop,GDSN10105,4.6.1,NewAsset,05-04-2024,24-03-2024,16-05-2024,Marlow Fernloop,26-07-2024
+Quiet Volcano Logistics,Pebble Meadow 05,Snorvex Cargofern,Light Vehicle,Tracker,Nimbus Dispatch,No,FIC-PLUM-096,Jordan Lantern,GDSN10106,4.5.2,NewAsset,,,,Cameron Rockett,
+Paper Moon Delivery,Turtle Cloud 05,Tumblewick Haulbird,Light Vehicle,Tracker,Clover Haulage,No,FIC-MINT-097,Emery Puddlewick,GDSN10107,4.7.3,NewAsset,,,,Emery Puddlewick,
+Bramble Rocket Transport,Orbit Meadow 05,Glimmerax Fieldhopper,Heavy Vehicle,Tracker,Comet Packing,No,FIC-KITE-098,Riley Moonwhistle,GDSN10108,5.0.1,NewAsset,,,,Riley Moonwhistle,
+Lemon Compass Freight,Thimble Loop 05,Cranklewood Routebeetle,Light Vehicle,Tracker,Nimbus Dispatch,No,FIC-KITE-099,Skyler Doodle,GDSN10109,4.6.0,NewAsset,08-06-2025,12-07-2024,,Skyler Doodle,
+Dandelion Bridge Cargo,Pancake Station 05,Vorpin Trailbox,Medium Vehicle,Tracker,Cloud Sorting,No,FIC-ORBT-100,Alex Tumble,GDSN10110,5.1.0,NewAsset,12-02-2025,20-02-2025,02-05-2024,Riley Doodle,21-09-2026
+Moonfern Haulage,Mango Express 06,Zorvex Trailwhale,Medium Vehicle,Tracker,Comet Packing,No,FIC-KITE-101,Finley Mossbucket,GDSN10111,4.5.2,NewAsset,,,,Finley Mossbucket,
+Coppercloud Transit,Comet Garden 06,Mimbleton Cargofox,Medium Vehicle,Tracker,Nimbus Dispatch,No,FIC-MINT-102,Remy Lantern,GDSN10112,4.6.0,NewAsset,,,,Remy Lantern,
+Velvet Comet Cargo,Moonbeam Loop 06,Quorli Ridgehopper,Light Vehicle,Tracker,Pebble Delivery,No,FIC-MINT-103,Riley Thistledown,GDSN10113,4.6.1,NewAsset,,,,Casey Frostbutton,
+Juniper Arc Mobility,Pebble Circuit 06,Veltrix Moonhauler,Medium Vehicle,Tracker,Marshmallow Cargo,No,FIC-ZING-104,Blair Clover,GDSN10114,4.7.0,NewAsset,,,,Blair Clover,
+Blue Lantern Carriers,Marshmallow Express 06,Praxle Dustkipper,Light Vehicle,Tracker,Pebble Delivery,No,FIC-PLUM-105,Rowan Mossbucket,GDSN10115,5.0.1,NewAsset,,,,Rowan Mossbucket,
+Pixel Harbor Logistics,Acorn Parade 06,Blimberock Roadpuff,Medium Vehicle,Tracker,Kettle Freight,No,FIC-ORBT-106,Arden Clover,GDSN10116,5.1.0,NewAsset,21-09-2025,19-08-2025,,Arden Clover,
+Misty Orbit Freight,Lantern Loop 06,Nuvanta Skywagon,Medium Vehicle,Tracker,Tinsel Transit,No,FIC-KITE-107,Arden Rockett,GDSN10117,5.1.0,NewAsset,,,,Jordan Thistledown,
+Cobalt Meadow Transport,Thimble Parade 06,Floopster Ironfin,Heavy Vehicle,Tracker,Tinsel Transit,No,FIC-ZING-108,Taylor Pebble,GDSN10118,4.7.0,NewAsset,07-05-2024,22-02-2025,,Taylor Pebble,
+Wafflewood Distribution,Moonbeam Harbor 06,Kavoodle Stoneglider,Heavy Vehicle,Tracker,Velvet Routing,No,FIC-ORBT-109,Sunny Puddlewick,GDSN10119,4.5.2,NewAsset,,,,Sunny Puddlewick,
+Amber Kite Industrial,Pancake Circuit 06,Razzimo Driftcart,Medium Vehicle,Tracker,Jigsaw Logistics,No,FIC-PLUM-110,Alex Thistledown,GDSN10120,5.1.0,NewAsset,19-01-2024,17-08-2024,,Alex Thistledown,
+Cloudberry Routeworks,Orbit Express 06,Wexberry Loadrunner,Light Vehicle,Tracker,Jigsaw Logistics,No,FIC-ORBT-111,Avery Fernloop,GDSN10121,5.0.1,NewAsset,,,,Avery Fernloop,
+Marble Finch Cargo,Orbit Meadow 06,Tromble Peakmover,Medium Vehicle,Tracker,Lantern Routes,No,FIC-KITE-112,Reese Starling,GDSN10122,4.6.0,NewAsset,16-07-2025,30-05-2025,10-01-2024,Reese Starling,22-09-2026
+Puddlejump Fleet Co.,Lantern Circuit 06,Jibberlane Cloudtruck,Heavy Vehicle,Tracker,Marshmallow Cargo,No,FIC-ZING-113,Wren Moonwhistle,GDSN10123,5.0.1,NewAsset,19-01-2024,16-08-2024,28-05-2024,Sunny Moonwhistle,
+Silver Acorn Transit,Thimble Harbor 06,Orbito Gravelkite,Medium Vehicle,Tracker,Lantern Routes,No,FIC-KITE-114,Skyler Rockett,GDSN10124,4.6.0,NewAsset,04-03-2025,13-01-2024,20-01-2025,Skyler Rockett,12-03-2024
+Neon Thistle Haulers,Thimble Trail 06,Puffalo Ridgevan,Light Vehicle,Tracker,Orbit Supplies,No,FIC-MINT-115,Wren Copperfield,GDSN10125,4.6.1,NewAsset,17-10-2024,02-06-2024,20-09-2025,Wren Copperfield,29-10-2024
+Quiet Volcano Logistics,Turtle Meadow 06,Snorvex Cargofern,Light Vehicle,Tracker,Moon Parceling,No,FIC-PLUM-116,Sage Rockett,GDSN10126,4.5.2,NewAsset,,,,Sage Rockett,
+Paper Moon Delivery,Mango Circuit 06,Tumblewick Haulbird,Heavy Vehicle,Tracker,Pebble Delivery,No,FIC-KITE-117,Indigo Tumble,GDSN10127,4.5.2,NewAsset,31-10-2025,24-04-2025,15-04-2026,Robin Rockett,06-07-2025
+Bramble Rocket Transport,Velvet Trail 06,Glimmerax Fieldhopper,Light Vehicle,Tracker,Orbit Supplies,No,FIC-ORBT-118,River Doodle,GDSN10128,4.6.1,NewAsset,20-05-2026,11-11-2025,20-07-2025,River Doodle,28-07-2026
+Lemon Compass Freight,Pebble Harbor 06,Cranklewood Routebeetle,Medium Vehicle,Tracker,Cloud Sorting,No,FIC-ZING-119,Finley Tumble,GDSN10129,4.6.0,NewAsset,01-06-2025,05-09-2024,02-04-2025,Finley Tumble,
+Dandelion Bridge Cargo,Turtle Harbor 06,Vorpin Trailbox,Light Vehicle,Tracker,Tinsel Transit,No,FIC-KITE-120,Parker Thistledown,GDSN10130,4.6.1,NewAsset,09-02-2026,15-11-2025,,Parker Thistledown,

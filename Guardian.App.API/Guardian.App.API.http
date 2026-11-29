@@ -1,0 +1,6 @@
+@Guardian.App.API_HostAddress = http://localhost:5031
+
+GET {{Guardian.App.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

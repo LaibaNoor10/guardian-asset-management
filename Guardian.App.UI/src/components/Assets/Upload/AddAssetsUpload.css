@@ -1,0 +1,206 @@
+.asset-upload-content {
+  min-height: calc(100vh - 76px);
+  overflow: visible;
+  padding: clamp(28px, 6vh, 48px) 0 30px;
+}
+
+.asset-upload-heading {
+  align-items: center;
+  margin-bottom: clamp(18px, 3vh, 30px);
+}
+.asset-upload-count {
+  padding: 9px 12px;
+  border: 1px solid #dfe6f0;
+  border-radius: 5px;
+  color: #778197;
+  background: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+.asset-dropzone {
+  display: flex;
+  min-height: clamp(190px, 28vh, 270px);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 32px;
+  border: 2px dashed #a9b9d6;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #fff 0%, #f8faff 100%);
+  transition:
+    border-color 160ms ease,
+    background 160ms ease;
+}
+.asset-dropzone.is-dragging {
+  border-color: #397de8;
+  background: #eef5ff;
+}
+.upload-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 14px;
+  place-items: center;
+  border: 1px solid #b8cdf7;
+  border-radius: 50%;
+  color: #397de8;
+  background: #edf4ff;
+  font-size: 27px;
+  font-weight: 300;
+  line-height: 1;
+}
+.asset-dropzone h2,
+.assets-table-heading h2 {
+  margin: 0;
+  color: #101a35;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+}
+.asset-dropzone p {
+  margin: 8px 0 20px;
+  color: #778197;
+  font-size: 12px;
+}
+.upload-button {
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 5px;
+  color: #fff;
+  background: #397de8;
+  box-shadow: 0 8px 16px rgba(57, 125, 232, 0.2);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.upload-button:hover {
+  background: #286bd4;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.assets-table-section {
+  display: flex;
+  flex-direction: column;
+  margin-top: clamp(20px, 3vh, 34px);
+  border: 1px solid #e7ebf2;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(16, 26, 53, 0.035);
+}
+.assets-table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 22px;
+  border-bottom: 1px solid #edf0f4;
+}
+.assets-table-heading .card-kicker {
+  margin-bottom: 6px;
+}
+.assets-table-heading > span {
+  color: #9ba4b4;
+  font-size: 11px;
+}
+.assets-table-wrap {
+  max-height: min(400px, 45vh);
+  flex: 0 1 auto;
+  overflow-x: auto;
+  overflow-y: auto;
+}
+.assets-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.assets-table th {
+  position: sticky;
+  top: 0;
+  padding: 13px 22px;
+  color: #9ba4b4;
+  background: #fbfcfe;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.assets-table td {
+  padding: 17px 22px;
+  border-top: 1px solid #edf0f4;
+  color: #778197;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.assets-table .asset-file-name {
+  color: #101a35;
+  font-weight: 700;
+}
+.file-icon {
+  display: inline-grid;
+  width: 27px;
+  height: 27px;
+  margin-right: 10px;
+  place-items: center;
+  border-radius: 5px;
+  color: #397de8;
+  background: #edf4ff;
+  font-size: 15px;
+  font-weight: 400;
+}
+.asset-status {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 4px;
+  color: #24845d;
+  background: #eaf8f1;
+  font-size: 10px;
+  font-weight: 800;
+}
+.asset-status-failed {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 4px;
+  color: #d93025;
+  background: #f9ebeb;
+  font-size: 10px;
+  font-weight: 800;
+}
+.assets-empty-row td {
+  padding: 38px 22px;
+  color: #9ba4b4;
+  text-align: center;
+}
+
+@media (max-width: 560px) {
+  .upload-heading {
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .upload-count {
+    align-self: start;
+  }
+  .asset-dropzone {
+    min-height: 150px;
+    padding: 24px 16px;
+    text-align: center;
+  }
+  .assets-table-heading {
+    align-items: start;
+    gap: 10px;
+    flex-direction: column;
+    padding: 18px;
+  }
+  .assets-table th,
+  .assets-table td {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}

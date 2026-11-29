@@ -1,0 +1,38 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+**/bin/
+**/obj/
+
+# Node
+**/node_modules/
+**/dist/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+
+# ASP.NET Core configuration
+**/appsettings.Development.json
+**/appsettings.Production.json
+
+# Logs
+*.log
+
+# Uploaded/generated files
+**/UploadedFiles/
+**/uploads/
+
+# Database files
+*.mdf
+*.ldf
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
