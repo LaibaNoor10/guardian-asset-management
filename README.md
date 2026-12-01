@@ -4,14 +4,15 @@ Guardian is a full-stack asset-management application for tracking assets throug
 
 > All sample data in this repository (companies, fleets, vehicles, contacts) is synthetic and created for demonstration only.
 >
+> Every new account is assigned the Admin role so all pages can be explored. Role-based UI restrictions are not enabled in this version.
+>
 > Guardian is an independent portfolio project. It is not affiliated with, endorsed by, or connected to any company or product of the same name.
 
 ## Features
 
 - **Authentication & Security**
   - Passwordless login with a one-time passcode sent by email
-  - JWT-based authentication
-  - Role-based authorization
+  - JWT authentication with Admin role support
   - Token revocation and logout
   - Audit logging of security and asset events
 
@@ -272,6 +273,6 @@ npm run preview
 
 ## License
 
-Copyright (c) 2026 Laiba Noor Choudhary. All rights reserved.
+Copyright (c) 2026 Laiba Noor Chaudhary. All rights reserved.
 
 This repository is published for portfolio and review purposes. See [LICENSE](LICENSE) for details. To request permission to use any part of it, contact me via my GitHub profile.
